@@ -14,14 +14,14 @@ For the machine learning component of the project, I explored several options an
 
 By using TensorFlow Lite, the gesture recognition model can be trained and deployed directly on the ESP32, ensuring smooth and accurate real-time hand gesture detection.
 
-<img src="https://github.com/user-attachments/assets/d36e9aaf-4f86-4fc8-a849-c051938288af" alt="TensorflowLite" width="300"/>
+<img src="https://github.com/user-attachments/assets/d36e9aaf-4f86-4fc8-a849-c051938288af" alt="TensorflowLite" width="500"/>
 
 ## Flex Sensors
 The core input mechanism for the SmartGlove is a set of **flex sensors**. These sensors vary their resistance based on how much they are bent, making them ideal for detecting finger movements. Each finger will have one flex sensor attached, allowing the glove to capture and process hand gestures accurately.
 
 For the SmartGlove, **5 flex sensors** will be used to cover all five fingers. Each flex sensor costs **LKR 2,750**, bringing the total cost for the sensors to **LKR 13,750**.
 
-<img src="https://github.com/user-attachments/assets/3f3636d5-9738-4edd-9c76-0499cd342aef" alt="flexSensor" width="300"/>
+<img src="https://github.com/user-attachments/assets/99602182-9678-4670-a0b2-ac3d157ca10e" alt="SmartGlove" width="300"/>
 <img src="https://github.com/user-attachments/assets/bd44e7c4-2649-41a8-a0f1-8988e2108d79" alt="SmartGlove" width="300"/>
 
 ## Summary
