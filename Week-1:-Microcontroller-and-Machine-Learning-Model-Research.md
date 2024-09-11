@@ -8,6 +8,7 @@ After evaluating several options, I decided to use the **ESP32** microcontroller
 Another key factor for selecting the ESP32 was its affordability, priced at **LKR 1,500**, making it an excellent option for this project without compromising on performance.
 
 ![ESP32](https://github.com/user-attachments/assets/5f861c8b-3c01-4997-b798-b858e388d406)
+<img src="https://github.com/user-attachments/assets/5f861c8b-3c01-4997-b798-b858e388d406" alt="ESP32" width="300"/>
 
 ## Machine Learning Model Selection: **TensorFlow Lite**
 For the machine learning component of the project, I explored several options and ultimately selected **TensorFlow Lite**. TensorFlow Lite is a lightweight version of TensorFlow, designed specifically for running on resource-constrained devices like microcontrollers. Its ability to provide **low-latency** and **efficient inference** makes it perfect for real-time gesture recognition.
