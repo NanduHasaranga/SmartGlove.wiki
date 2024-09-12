@@ -15,7 +15,7 @@ The flex sensor's resistance varies between approximately 20kΩ and 54kΩ. To de
 
 ### Circuit Diagram
 
-![Circuit Diagram](path/to/circuit_diagram.png)  *(Ensure to add a link or image of your circuit diagram)*
+![Circuit Diagram](path/to/circuit_diagram.png) 
 
 ### Connections
 
