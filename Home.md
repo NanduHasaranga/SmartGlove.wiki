@@ -17,7 +17,7 @@ The **SmartGlove** is an innovative wearable device designed to recognize hand g
   - **Flex Sensors**: To detect the bending of fingers.
   - **ESP32**: As the main microcontroller for handling sensor input and wireless communication.
   - **Audio Output Module**: For converting gestures into audio commands.
-- **Development Environment**: VSCode, Arduino IDE, Wokwi Simulator
+- **Development Environment**: VSCode, Arduino IDE, PlatformIO
 - **Machine Learning Framework**: TensorFlow Lite for gesture recognition.
 
 ## Weekly Progress
