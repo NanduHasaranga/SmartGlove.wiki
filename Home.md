@@ -3,6 +3,8 @@
 ## Project Overview
 The **SmartGlove** is an innovative wearable device designed to recognize hand gestures and convert them into audio commands, as well as control smart home automation systems. This project aims to develop a responsive, user-friendly solution that empowers individuals with speech impairments to communicate through hand gestures while also providing intuitive gesture-based control over connected smart devices. Using advanced flex sensors and a powerful microcontroller, the SmartGlove captures precise finger movements and translates them into specific audio outputs and control signals for home automation. The development process will be documented, from initial design and prototyping to final implementation, providing a detailed overview of each stage.
 
+![SmartGloveHome](https://github.com/user-attachments/assets/39d6b4cc-ab44-46ae-8fd2-bf972ecedf96)
+
 ## Proposed Features
 - **Gesture Recognition**: Detect and interpret hand gestures using advanced flex sensors.
 - **Audio Output**: Convert gestures into real-time audio feedback to assist with communication for speech-impaired individuals.
@@ -23,7 +25,3 @@ The **SmartGlove** is an innovative wearable device designed to recognize hand g
 ## Weekly Progress
 - **Week 1**: Define project requirements and research gesture recognition technologies. Select microcontroller and flex sensors for the SmartGlove.
 - **Week 2**: Interface flex sensors with ESP32 and set up a basic gesture recognition system. Configure serial communication for testing sensor outputs.
-- **Week 3**: Implement the TensorFlow Lite model for gesture recognition. Test with basic gestures and fine-tune the model.
-- **Week 4**: Develop the audio output functionality to translate recognized gestures into spoken commands using a speaker module.
-- **Week 5**: Integrate smart home automation features to control devices using recognized gestures. Test with lights and fans for proof of concept.
-- **Week 6**: Optimize hardware and software for real-time responsiveness. Refine machine learning models to improve accuracy and add more complex gestures.
