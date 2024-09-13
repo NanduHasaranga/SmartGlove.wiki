@@ -14,8 +14,7 @@ In Week 3, I focused on setting up the actual hardware for the SmartGlove projec
 The flex sensor's resistance varies between approximately 20kΩ and 54kΩ. To determine the optimal resistor for the voltage divider circuit, I calculated that a 33kΩ resistor would provide suitable voltage levels for accurate sensor readings. 
 
 ### Circuit Diagram
-
-<img src="https://github.com/user-attachments/assets/d285d975-33f3-4b08-91d2-e72efba462ae" alt="ESP32" width="300"/>
+<img src="https://github.com/user-attachments/assets/b20473ee-a925-40c0-a658-5b268a3957df" alt="ESP32" width="300"/>
 
 ### Connections
 
