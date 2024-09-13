@@ -15,9 +15,7 @@ The flex sensor's resistance varies between approximately 20kΩ and 54kΩ. To de
 
 ### Circuit Diagram
 
-![Demo1](https://github.com/user-attachments/assets/d285d975-33f3-4b08-91d2-e72efba462ae)
-
-![Circuit Diagram](path/to/circuit_diagram.png) 
+<img src="https://github.com/user-attachments/assets/d285d975-33f3-4b08-91d2-e72efba462ae" alt="ESP32" width="300"/>
 
 ### Connections
 
